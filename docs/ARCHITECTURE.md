@@ -1,5 +1,9 @@
 # 工程架构 v0.1
 
+## 产品约束（P01 已确认，具体实现待 P04/P06）
+
+应用壳默认三空间：浏览、关注、媒体库；个人资料/设置走顶部头像入口。共享内容导航保持各自返回路径。游客可访问授权公开内容；需要账户的操作按需登录。退出视频默认暂停并保存进度；显式小窗、全屏切换与退出详情区分处理。
+
 ## 技术路线（待 Dev00 兼容性验证）
 
 Kotlin + Jetpack Compose；Navigation 3（若稳定性/兼容性不达标，采用 ADR 记录替代）；Media3/ExoPlayer；Coil 3；Retrofit/OkHttp + Kotlinx Serialization；Room、DataStore；Hilt；ViewModel/StateFlow、协程；Macrobenchmark、Compose UI 测试；GitHub Actions。最低 Android 10（API 29）暂定，版本在工程启动时锁定。SaltUI 只作可选参考或经许可审查后的实现依赖，不主导视觉。
